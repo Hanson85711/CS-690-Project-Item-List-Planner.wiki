@@ -1,0 +1,34 @@
+Welcome to the CS-690-Project-Item-List-Planner wiki!
+
+# Scenario Given
+
+A Day in the Life of Clara
+
+Clara wakes up excited—it’s the day before her weekend getaway. She grabs a notepad to start making her packing list but quickly gets distracted by a call from a friend who’s joining her on the trip.
+
+“I’ll finish the list later,” Clara says, tossing the notepad onto the table.
+
+Late Morning
+
+At work, Clara mentions her trip to her colleague Jack, who asks, “Did you pack sunscreen? I always forget that.” Clara laughs nervously, realizing she hadn’t even thought about sunscreen. She adds it to her mental list, hoping she won’t forget it again.
+
+Lunch
+
+During lunch, Clara scrolls through a travel blog for packing tips. “Don’t forget chargers, toiletries, and snacks,” the post reads. Clara jots down a few more items on a sticky note but feels overwhelmed by the growing list.
+
+“I wish there was an easier way to organize this,” she mutters.
+
+Afternoon
+
+On the way home, Clara stops by a store to pick up some last-minute items.As she walks through the aisles, she wonders if she already has enough toiletries at home.“I think I do,” she says but grabs extras just in case.
+
+Evening
+
+Back home, Clara starts packing her suitcase. Halfway through, she realizes she forgot to buy a power adapter for her international trip. “Great,” she sighs, adding it to a late-night shopping trip.
+
+Looking at her messy checklist, Clara thinks, “I really need a better system to keep track of this.”
+
+# Business Requirement 
+This software will aim to add the user in reducing forgotten items and duplicate purchases by providing functions that aid in trip planning and organized packing tracker. 
+
+
