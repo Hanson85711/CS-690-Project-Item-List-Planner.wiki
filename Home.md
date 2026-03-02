@@ -1,6 +1,6 @@
 Welcome to the CS-690-Project-Item-List-Planner wiki!
 
-# Scenario Given
+##  Scenario Given
 
 A Day in the Life of Clara
 
@@ -28,7 +28,7 @@ Back home, Clara starts packing her suitcase. Halfway through, she realizes she 
 
 Looking at her messy checklist, Clara thinks, “I really need a better system to keep track of this.”
 
-# Business Requirement 
+##  Business Requirement 
 This software will aim to aid the user in reducing forgotten items and duplicate purchases by providing functions that aid in trip planning and organized packing tracker. 
 
 
