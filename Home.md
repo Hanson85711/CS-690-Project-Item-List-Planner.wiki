@@ -40,6 +40,7 @@ This software will aim to aid the user in reducing forgotten items and duplicate
   * FR2: User can edit the name of items and quantity in a list
   * FR3: User can delete items off a list
   * FR4: User will mark items as packed/unpacked
+  * NFR: Users should take no more than 1 minute on average to edit individual items in list.
 * UC3: Inventory management
   * FR1: System will show user a list of what items need to be restocked (Item count has hit 0)
   * FR2: User can add items to the inventory list
@@ -51,6 +52,8 @@ This software will aim to aid the user in reducing forgotten items and duplicate
 * UC5: Memory Management
   * FR1: System will save the trips and respective packing lists to memory
   * FR2: User will be able to view and bring up the saved trips and respective packing lists 
+
+
 
 
 
