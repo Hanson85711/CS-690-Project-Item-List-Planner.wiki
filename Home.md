@@ -29,6 +29,6 @@ Back home, Clara starts packing her suitcase. Halfway through, she realizes she 
 Looking at her messy checklist, Clara thinks, “I really need a better system to keep track of this.”
 
 # Business Requirement 
-This software will aim to add the user in reducing forgotten items and duplicate purchases by providing functions that aid in trip planning and organized packing tracker. 
+This software will aim to aid the user in reducing forgotten items and duplicate purchases by providing functions that aid in trip planning and organized packing tracker. 
 
 
