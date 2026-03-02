@@ -35,5 +35,7 @@ This software will aim to aid the user in reducing forgotten items and duplicate
 * UC1: Trip creation and planning
   * FR1: User can create a trip with destination, date, and trip type (e.g. beach day trip, business, international, etc...)
   * FR2: System will have preset recommended packing lists based on trip type
+  * FR3: User will be able to view and bring up the saved trips and respective packing lists.
+
 
 
