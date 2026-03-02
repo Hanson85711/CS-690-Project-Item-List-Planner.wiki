@@ -35,7 +35,6 @@ This software will aim to aid the user in reducing forgotten items and duplicate
 * UC1: Trip creation and planning
   * FR1: User can create a trip with destination, date, and trip type (e.g. beach day trip, business, international, etc...)
   * FR2: System will have preset recommended packing lists based on trip type
-  * FR3: User will be able to view and bring up the saved trips and respective packing lists
 * UC2: Packing List Management
   * FR1: User can add items to a list
   * FR2: User can edit the name of items and quantity in a list
@@ -49,9 +48,9 @@ This software will aim to aid the user in reducing forgotten items and duplicate
 * UC4: Shopping List Creation
   * FR1: System will create a shopping list based on items left unpacked
   * FR2: System will omit items from list that still have stock in inventory
-* UC5: Sharing/Joint Planning
-  * FR1: User will be able to share planning list with others
-  * FR2: List will allow users to edit the same packing list and have real time status changes.  
+* UC5: Memory Management
+  * FR1: System will save the trips and respective packing lists to memory
+  * FR2: User will be able to view and bring up the saved trips and respective packing lists 
 
 
 
