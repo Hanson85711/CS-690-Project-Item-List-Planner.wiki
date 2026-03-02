@@ -31,4 +31,9 @@ Looking at her messy checklist, Clara thinks, “I really need a better system t
 ##  Business Requirement 
 This software will aim to aid the user in reducing forgotten items and duplicate purchases by providing functions that aid in trip planning and organized packing tracker. 
 
+### Use Cases
+* UC1: Trip creation and planning
+  * FR1: User can create a trip with destination, date, and trip type (e.g. beach day trip, business, international, etc...)
+  * FR2: System will have preset recommended packing lists based on trip type
+
 
