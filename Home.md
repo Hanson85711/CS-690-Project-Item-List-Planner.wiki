@@ -52,8 +52,9 @@ This software will aim to aid the user in reducing forgotten items and duplicate
 * UC5: Memory Management
   * FR1: System will save the trips and respective packing lists to memory
   * FR2: User will be able to view and bring up the saved trips and respective packing lists 
-
-
+* UC6: Item Classification
+  * FR1: Packing and Inventory List should have items sorted into categories
+  * FR2: User should be able to create categories 
 
 
 
