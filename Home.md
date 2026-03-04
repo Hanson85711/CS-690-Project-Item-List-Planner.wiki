@@ -60,3 +60,10 @@ This software will aim to aid the user in reducing forgotten items and duplicate
 * The UI will be console-based.
 * Required to use latest version of dotnet (10 currently)
 
+## Prioritization
+
+Highest Priority: The highest priority I'm assigning is for the base functions of the software to work. This would mean user needs to be able to create a trip with an assigned packing list for said trip, save it, and be able to bring it up whenever they need it. Alongside this, I've assigned item categorization for organization in order to help user view the list in an organized and easier to read fashion. Otherwise without categories, the list would be an unorganized digital version of the messy list described in the scenario.
+
+Medium Priority: The medium priority I'm assigning here is to work on the home inventory management. I believe for this to be pretty important but not as important as the core functions which is why this is medium priority. An inventory list will help reduce the chances of the user buying and stocking too many items that they already have at home. As this goes together with the goal of reducing duplicate item purchases and aiding organization, I've also assigned the automatic shopping list creation feature to go together with this. 
+
+Lowest Priority: For the lowest priority, I've assigned the functions I deemed to be quality of life/helpful features but not absolutely necessary. For this, I've assigned the ability for the user to have preset packing templates/lists that will be assigned based on the trip type should they choose it. This will help reduce the headache of having to plan all the items and missing items off the list. In addition, I've also added the feature to generate a list of items that needs to be restocked for the home inventory. I don't deem this to be necessary as it is a low level feature that will help the user in maintaining a stocked home inventory but not crucial for the goal of trip planning specifically. Hence this is the lowest priority and I'm unsure if I'd include it in the end. 
