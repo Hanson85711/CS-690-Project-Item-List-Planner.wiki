@@ -34,12 +34,12 @@ This software will aim to aid the user in reducing forgotten items and duplicate
 ### Use Cases
 * UC1: Trip creation and planning
   * [FR1: User can create a trip with destination, date, and trip type (e.g. beach day trip, business, international, etc...)](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/1)
-  * FR2: System will have preset recommended packing lists based on trip type
+  * [FR2: System will have preset recommended packing lists based on trip type](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/2)
 * UC2: Packing List Management
-  * FR1: User can add items to a list
-  * FR2: User can edit the name of items and quantity in a list
-  * FR3: User can delete items off a list
-  * FR4: User will mark items as packed/unpacked
+  * [FR1: User can add items to a list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/3)
+  * [FR2: User can edit the name of items and quantity in a list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/3)
+  * [FR3: User can delete items off a list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/3)
+  * [FR4: User will mark items as packed/unpacked](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/3)
   * NFR: Users should take no more than 1 minute on average to edit individual items in list.
 * UC3: Inventory management
   * FR1: System will show user a list of what items need to be restocked (Item count has hit 0)
