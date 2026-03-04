@@ -43,9 +43,9 @@ This software will aim to aid the user in reducing forgotten items and duplicate
   * NFR: Users should take no more than 1 minute on average to edit individual items in list.
 * UC3: Inventory management
   * FR1: [System will show user a list of what items need to be restocked (Item count has hit 0)](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/6)
-  * FR2: User can add items to the inventory list
-  * FR3: User can edit item quantity in inventory list
-  * FR4: User can remove items off inventory list
+  * FR2: [User can add items to the inventory list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/9)
+  * FR3: [User can edit item quantity in inventory list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/9)
+  * FR4: [User can remove items off inventory list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/9)
 * UC4: Shopping List Creation
   * FR1: [System will create a shopping list based on items left unpacked](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/8)
   * FR2: [System will omit items from list that still have stock in inventory](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/8)
