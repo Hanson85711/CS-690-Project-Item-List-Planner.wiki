@@ -56,5 +56,7 @@ This software will aim to aid the user in reducing forgotten items and duplicate
   * FR1: [Packing and Inventory List should have items sorted into categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5)
   * FR2: [User should be able to create categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5) 
 
-
+### Constraints
+* The UI will be console-based.
+* Required to use latest version of dotnet (10 currently)
 
