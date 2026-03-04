@@ -53,8 +53,8 @@ This software will aim to aid the user in reducing forgotten items and duplicate
   * FR1: System will save the trips and respective packing lists to memory
   * FR2: User will be able to view and bring up the saved trips and respective packing lists 
 * UC6: Item Classification
-  * FR1: Packing and Inventory List should have items sorted into categories
-  * FR2: User should be able to create categories 
+  * FR1: [Packing and Inventory List should have items sorted into categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5)
+  * FR2: [User should be able to create categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5) 
 
 
 
