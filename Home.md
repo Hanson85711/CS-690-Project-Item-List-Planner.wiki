@@ -42,7 +42,7 @@ This software will aim to aid the user in reducing forgotten items and duplicate
   * FR4: [User will mark items as packed/unpacked](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/3)
   * NFR: Users should take no more than 1 minute on average to edit individual items in list.
 * UC3: Inventory management
-  * FR1: System will show user a list of what items need to be restocked (Item count has hit 0)
+  * FR1: [System will show user a list of what items need to be restocked (Item count has hit 0)](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/6)
   * FR2: User can add items to the inventory list
   * FR3: User can edit item quantity in inventory list
   * FR4: User can remove items off inventory list
