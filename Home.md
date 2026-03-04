@@ -47,7 +47,7 @@ This software will aim to aid the user in reducing forgotten items and duplicate
   * FR3: User can edit item quantity in inventory list
   * FR4: User can remove items off inventory list
 * UC4: Shopping List Creation
-  * FR1: System will create a shopping list based on items left unpacked
+  * FR1: [System will create a shopping list based on items left unpacked](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/8)
   * FR2: System will omit items from list that still have stock in inventory
 * UC5: Memory Management
   * FR1: [System will save the trips and respective packing lists to memory](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/7)
