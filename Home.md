@@ -33,9 +33,9 @@ This software will aim to aid the user in reducing forgotten items and duplicate
 
 ### Use Cases
 * UC1: Trip creation and planning
-  * FR1: [User can create a trip with destination, date, and trip type (e.g. beach day trip, business, international, etc...)](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/1)
-  * NFR: Usability: A new user should be able to understand how to create a trip within a minute on average.  
+  * FR1: [User can create a trip with destination, date, and trip type (e.g. beach day trip, business, international, etc...)](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/1) 
   * FR2: [System will have preset recommended packing lists based on trip type](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/2)
+  * NFR: Usability: A new user should be able to understand how to create a trip within a minute on average. 
 * UC2: Packing List Management
   * FR1: [User can add items to a list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/3)
   * FR2: [User can edit the name of items and quantity in a list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/3)
