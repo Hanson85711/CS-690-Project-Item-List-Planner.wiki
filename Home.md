@@ -35,8 +35,8 @@ This software will aim to aid the user in reducing forgotten items and duplicate
 * UC1: Trip creation and planning
   * FR1: [User can create a trip with destination, date, and trip type (e.g. beach day trip, business, international, etc...)](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/1) 
   * FR2: [System will have preset recommended packing lists based on trip type](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/2)
-  * NFR: Usability: A new user should be able to understand how to create a trip within a minute on average and no more than 3 minutes.
-  * NFR: Reliability: The system must be able to successfully create trip data with 5 failure runs at most out of 1000.   
+  * NFR: [Usability: A new user should be able to understand how to create a trip within a minute on average and no more than 3 minutes.](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/11)
+  * NFR: [Reliability: The system must be able to successfully create trip data with 5 failure runs at most out of 1000.] (https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/12)   
 * UC2: Packing List Management
   * FR1: [User can add items to a list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/3)
   * FR2: [User can edit the name of items and quantity in a list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/3)
@@ -51,14 +51,14 @@ This software will aim to aid the user in reducing forgotten items and duplicate
 * UC4: Shopping List Creation
   * FR1: [System will create a shopping list based on items left unpacked](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/8)
   * FR2: [System will omit items from list that still have stock in inventory](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/8)
-  * NFR: Reliability: System will fail at most 5 times out of 1000 experimental runs when automatically creating shopping list. 
+  * NFR: [Reliability: System will fail at most 5 times out of 1000 experimental runs when automatically creating shopping list.](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/12) 
 * UC5: Memory Management
   * FR1: [System will save the trips and respective packing lists to memory](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/7)
   * FR2: [User will be able to view and bring up the saved trips and respective packing lists](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/7) 
 * UC6: Item Classification
   * FR1: [Packing and Inventory List should have items sorted into categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5)
   * FR2: [User should be able to create categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5) 
-  * NFR: Usability: Users should be able to navigate to their item quickly in 30 seconds or less.
+  * NFR: [Usability: Users should be able to navigate to their item quickly in 30 seconds or less.](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/12)
 
 ### Constraints
 * The UI will be console-based.
