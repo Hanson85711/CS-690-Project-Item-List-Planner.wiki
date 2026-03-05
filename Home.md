@@ -58,7 +58,7 @@ This software will aim to aid the user in reducing forgotten items and duplicate
 * UC6: Item Classification
   * FR1: [Packing and Inventory List should have items sorted into categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5)
   * FR2: [User should be able to create categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5) 
-  * NFR: [Usability: Users should be able to navigate to their item quickly in 30 seconds or less.](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/12)
+  * NFR: [Usability: Users should be able to navigate to their item quickly in 30 seconds or less.](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/13)
 
 ### Constraints
 * The UI will be console-based.
