@@ -16,7 +16,8 @@
 
 ### UC5 Memory Management
 
-<img width="551" height="722" alt="UC5(1)" src="https://github.com/user-attachments/assets/4a82480d-570f-43e8-ba03-2cdfe290998c" />
+<img width="551" height="722" alt="UC5(2)" src="https://github.com/user-attachments/assets/a71626d6-7480-40a3-af28-f12df189f58a" />
+
 
 
 
