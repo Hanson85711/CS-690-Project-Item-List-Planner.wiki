@@ -12,7 +12,8 @@
 
 ### UC4: Shopping List Creation 
 
-<img width="476" height="709" alt="Untitled-Page-4" src="https://github.com/user-attachments/assets/07a9f91a-e1e4-4c00-96fe-c5fa8eb3e829" />
+<img width="476" height="767" alt="UC4" src="https://github.com/user-attachments/assets/68c7b4a7-8a1e-49f6-8ad5-b7910b1665c0" />
+
 
 ### UC5 Memory Management
 
