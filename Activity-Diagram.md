@@ -9,3 +9,7 @@
 ### UC3: Inventory Management
 
 <img width="552" height="538" alt="Untitled-Page-2" src="https://github.com/user-attachments/assets/51aee795-ffd7-46f1-ae54-35f1c74bf4bf" />
+
+### UC4: Shopping List Creation 
+
+<img width="476" height="709" alt="Untitled-Page-4" src="https://github.com/user-attachments/assets/07a9f91a-e1e4-4c00-96fe-c5fa8eb3e829" />
