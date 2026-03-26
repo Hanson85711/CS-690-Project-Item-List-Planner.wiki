@@ -42,23 +42,26 @@ This software will aim to aid the user in reducing forgotten items and duplicate
   * FR2: [User can edit the name of items and quantity in a list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/3)
   * FR3: [User can delete items off a list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/3)
   * FR4: [User will mark items as packed/unpacked](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/3)
+  * FR5: [Packing and Inventory List should have items sorted into categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5)
+  * FR6: [User should be able to create categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5) 
   * NFR: [Usability: Users should take no more than 1 minute on average to edit individual items in list.](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/4)
+  * NFR: [Usability: Users should be able to navigate to their item quickly in 30 seconds or less.](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/13)
 * UC3: Inventory management
   * FR1: [System will show user a list of what items need to be restocked (Item count has hit 0)](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/6)
   * FR2: [User can add items to the inventory list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/9)
   * FR3: [User can edit item quantity in inventory list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/9)
   * FR4: [User can remove items off inventory list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/9)
+  * FR5: [Packing and Inventory List should have items sorted into categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5)
+  * FR6: [User should be able to create categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5) 
+  * NFR: [Usability: Users should be able to navigate to their item quickly in 30 seconds or less.](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/13)
 * UC4: Shopping List Creation
   * FR1: [System will create a shopping list based on items left unpacked](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/8)
   * FR2: [System will omit items from list that still have stock in inventory](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/8)
   * NFR: [Reliability: System will fail at most 5 times out of 1000 experimental runs when automatically creating shopping list.](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/12) 
+  * NFR: [Usability: Users should be able to navigate to their item quickly in 30 seconds or less.](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/13)
 * UC5: Memory Management
   * FR1: [System will save the trips and respective packing lists to memory](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/7)
   * FR2: [User will be able to view and bring up the saved trips and respective packing lists](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/7) 
-* UC6: Item Classification
-  * FR1: [Packing and Inventory List should have items sorted into categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5)
-  * FR2: [User should be able to create categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5) 
-  * NFR: [Usability: Users should be able to navigate to their item quickly in 30 seconds or less.](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/13)
 
 ### Constraints
 * The UI will be console-based.
