@@ -4,4 +4,4 @@
 
 ## UC2: Packing List Management
 
-<img width="648" height="637" alt="Untitled(4)" src="https://github.com/user-attachments/assets/e326de28-f703-44cc-bdca-1817d35c5b09" />
+<img width="819" height="637" alt="Untitled(5)" src="https://github.com/user-attachments/assets/29b89986-d1b0-417b-871b-9a1955a39991" />
