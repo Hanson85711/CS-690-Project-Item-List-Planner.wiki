@@ -4,7 +4,7 @@
 ==================================
    Item Planner Manager
 ==================================
-  1. Trips
+  1. Manage Trips
   2. Inventory
   3. Exit
   
