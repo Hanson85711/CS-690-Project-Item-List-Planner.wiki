@@ -144,3 +144,5 @@
   Please Enter a Number for your Choice: _
 ==================================
 ```
+
+### Inventory UI will follow the same concept as they both retain almost identical functionalities. 
