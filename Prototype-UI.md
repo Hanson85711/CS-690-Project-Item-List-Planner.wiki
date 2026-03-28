@@ -57,6 +57,27 @@
 ==================================
 ```
 
+## View Packing List 
+
+```
+==================================
+  Packing List for: 
+  Beach Trip at Miami 03/07/2027 
+==================================
+  Toiletries (5/8 Packed)
+  Electronics (3/4 Packed)
+  Clothes (15/20 Packed)
+  Other (0/5 Packed)
+
+  1. View Category
+  2. Add new item
+  3. Return 
+  
+  
+  Please Enter a Number for your Choice: _
+==================================
+```
+
 ## Edit Trip Menu
 
 ```
