@@ -10,9 +10,9 @@
   
   Please Enter a Number for your Choice: _
 ==================================
-
+```
 ## Trip Selection Screen
-
+```
 ==================================
    Select a Trip
 ==================================
@@ -22,3 +22,4 @@
   
   Please Enter a Number for your Choice: _
 ==================================
+```
