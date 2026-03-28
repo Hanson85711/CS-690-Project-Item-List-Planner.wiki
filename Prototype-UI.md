@@ -51,6 +51,22 @@
   1. View Packing List
   2. Edit Trip Details
   3. Create a shopping list
+  4. Return to Trip Selection
+  
+  Please Enter a Number for your Choice: _
+==================================
+```
+
+## Edit Trip Menu
+
+```
+==================================
+   What would you like to edit?
+   Beach Trip at Miami 03/07/2027
+==================================
+  1. Trip Type
+  2. Destination
+  3. Date
   4. Return to Main Menu
   
   Please Enter a Number for your Choice: _
