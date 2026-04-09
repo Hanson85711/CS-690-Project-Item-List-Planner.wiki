@@ -72,3 +72,6 @@ Check current directory with:
 cd // Windows
 pwd // Mac/Linux
 ```
+
+### "Permission Denied" (Mac/Linux)
+Run ```chmod +x ItemPlanner```
