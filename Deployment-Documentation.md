@@ -37,7 +37,7 @@ ItemPlanner
 ```
 ### **Building and running via source files**
 
-**Clone the repository or download the ZIP file and unzip**
+**Clone the repository or download the latest source code release ZIP file under releases and unzip**
 
 ```
 git clone https://github.com/Hanson85711/CS-690-Project-Item-List-Planner.git
