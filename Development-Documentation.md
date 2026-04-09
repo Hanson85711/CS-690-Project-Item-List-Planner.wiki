@@ -1,4 +1,4 @@
-## Overview
+## Overview Version 1.0 Alpha
 
 The Item List Planner is a console-based application built using .NET 10.0 to help users organize item packing lists for their trip planning.
 
