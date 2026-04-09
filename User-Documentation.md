@@ -32,6 +32,16 @@ that's easy to identify which trip it is when referring back to it in the future
 <img width="264" height="108" alt="image" src="https://github.com/user-attachments/assets/3d95f173-208a-4439-a345-2dc1173022a4" />
 
 
+## Viewing Saved Trips
 
+Choosing the View Saved Trips will show you a list of your created trips.
+
+<img width="459" height="143" alt="image" src="https://github.com/user-attachments/assets/45b77692-9c11-4ad3-b6f4-1b8cc9d1563a" />
+
+Selecting a trip will bring up the corresponding packing list associated with the trip.
+
+<img width="413" height="378" alt="image" src="https://github.com/user-attachments/assets/4b09f077-67e7-4805-a1d6-7e734cf059d4" />
+
+**For Phase 1, only viewing has been implemented. Future versions will allow user to edit and update list item status.**
  
 
