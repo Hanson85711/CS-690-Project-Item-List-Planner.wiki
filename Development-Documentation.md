@@ -14,3 +14,7 @@ The application allows users to:
 * **Framework:** .NET 10.0
 * **UI Frontend:** Spectre Console
 * **Architecture:** Layered
+
+## Pre-Requisites
+**Ensure .NET 10.0 is installed prior to running the source code directly.**
+
