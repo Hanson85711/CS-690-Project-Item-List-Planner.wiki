@@ -19,6 +19,8 @@ The application allows users to:
 ## Pre-Requisites
 **Ensure .NET 10.0 is installed prior to running the source code directly.**
 
+
+## Running and building
 **Make sure your terminal is in the root project directory (ItemPlanner) before running these.** 
 
 **Running the project using source files**
