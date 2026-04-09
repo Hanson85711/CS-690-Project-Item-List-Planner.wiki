@@ -12,7 +12,7 @@ The application allows users to:
 ## Tech Stack
 * **Language:** C#
 * **Framework:** .NET 10.0
-* **UI Frontend:** Spectre Console
+* **Libraries:** Spectre Console
 * **Architecture:** Layered
 
 ## Pre-Requisites
