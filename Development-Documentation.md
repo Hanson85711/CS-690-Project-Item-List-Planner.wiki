@@ -14,6 +14,7 @@ The application allows users to:
 * **Framework:** .NET 10.0
 * **Libraries:** Spectre Console
 * **Architecture:** Layered
+* **Data Storage:** Local File system via text files
 
 ## Pre-Requisites
 **Ensure .NET 10.0 is installed prior to running the source code directly.**
