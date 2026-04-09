@@ -17,10 +17,10 @@ Here you're able to choose to create a new trip, view saved trips, and delete an
 **Create a Trip**
 Choosing to create a trip presents you with several prompts to enter information.
 
-* **Enter your destination:** Enter the name of the destination of your trip here (e.g. Paris, Florida Beach, Your parent's house). Anything
+* **Enter your destination:**    Enter the name of the destination of your trip here (e.g. Paris, Florida Beach, Your parent's house). Anything
 that's easy to identify which trip it is when referring back to it in the future. 
-* **Enter a date:*** Enter the date you're leaving for the trip. 
-* **What kind of trip is this?:** You'll be presented with several default options along with the option to enter your own. Options include beach trip, sightseeing trip and overseas trip. Should you choose to use one of the default options you will be presented with the option to use one of the preset packing lists associated with that trip type, to help you get started. 
+* **Enter a date:**    Enter the date you're leaving for the trip. 
+* **What kind of trip is this?:**    You'll be presented with several default options along with the option to enter your own. Options include beach trip, sightseeing trip and overseas trip. Should you choose to use one of the default options you will be presented with the option to use one of the preset packing lists associated with that trip type, to help you get started. 
 **Note: For the sake of showcasing the pre-release version for phase 1, preset packing list will come with Passport marked as packed status.**
 
 
