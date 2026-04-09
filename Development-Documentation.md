@@ -33,3 +33,19 @@ dotnet run
 dotnet publish -c Release
 ```
 
+## File Overview
+
+**Menu/UI**
+* ConsoleUI.cs: Handles the console app UI
+* Program.cs: Initiates the Console UI app
+
+**Class Data**
+* Domain.cs: Stores the app's base data classes. 
+
+**Data Handling**
+* DataManager.cs: Reads Trip File Data and handles saving new incoming trip data. 
+* PackingListManager.cs: Handles reading Packing List data and generating unique file names for new packing list files. 
+
+**Saving to File**
+* FileSaver.cs: Handles parsing and saving the trip and packing list data into a .txt file for system to read later. 
+
