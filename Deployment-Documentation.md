@@ -59,3 +59,16 @@ dotnet build
 ```
 dotnet run
 ```
+
+## Troubleshooting
+### "dotnet command not found"
+1. Install .NET SDK from official site.
+2. Restart Terminal and verify with ``` dotnet --version ```
+
+### "Couldn't find a project to run."
+Ensure you're currently in directory ItemPlanner.
+Check current directory with:
+```c#
+cd // Windows
+pwd // Mac/Linux
+```
