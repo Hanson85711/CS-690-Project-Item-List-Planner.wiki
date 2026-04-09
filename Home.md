@@ -1,4 +1,4 @@
-Welcome to the CS-690-Project-Item-List-Planner wiki!
+This app was built based on the scenario given below for the CS690 Final Project.
 
 ##  Scenario Given
 
