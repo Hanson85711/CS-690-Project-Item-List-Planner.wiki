@@ -13,3 +13,4 @@ The application allows users to:
 * **Language:** C#
 * **Framework:** .NET 10.0
 * **UI Frontend:** Spectre Console
+* **Architecture:** Layered
