@@ -1,5 +1,5 @@
 ## Getting Started
-Download and unzip the latest corresponding version for your OS. Run the program file ItemPlanner to launch the console app. 
+Download and unzip the latest corresponding version for your OS. You can find the latest version over at [Releases](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/releases). Run the program file ItemPlanner to launch the console app. 
 
 You'll be greeted with something that looks like this.
 
