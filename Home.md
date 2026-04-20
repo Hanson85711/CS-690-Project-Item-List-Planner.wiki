@@ -43,7 +43,7 @@ This software will aim to aid the user in reducing forgotten items and duplicate
   * FR3: [User can delete items off a list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/3)
   * FR4: [User will mark items as packed/unpacked](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/3)
   * FR5: [Packing and Inventory List should have items sorted into categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5)
-  * FR6: [User should be able to create categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5) 
+  * FR6: [User should be able to assign items to categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5) 
   * NFR: [Usability: Users should take no more than 1 minute on average to edit individual items in list.](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/4)
   * NFR: [Usability: Users should be able to navigate to their item quickly in 30 seconds or less.](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/13)
 * UC3: Inventory management
