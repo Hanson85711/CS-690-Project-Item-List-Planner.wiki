@@ -52,7 +52,6 @@ This software will aim to aid the user in reducing forgotten items and duplicate
   * FR3: [User can edit item quantity in inventory list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/9)
   * FR4: [User can remove items off inventory list](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/9)
   * FR5: [Packing and Inventory List should have items sorted into categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5)
-  * FR6: [User should be able to create categories](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/5) 
   * NFR: [Usability: Users should be able to navigate to their item quickly in 30 seconds or less.](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/13)
 * UC4: Shopping List Creation
   * FR1: [System will create a shopping list based on items left unpacked](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/issues/8)
