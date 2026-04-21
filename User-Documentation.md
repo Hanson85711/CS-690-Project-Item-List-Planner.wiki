@@ -35,8 +35,6 @@ that's easy to identify which trip it is when referring back to it in the future
 <img width="264" height="108" alt="image" src="https://github.com/user-attachments/assets/3d95f173-208a-4439-a345-2dc1173022a4" />
 
 
-**Note: For the sake of showcasing the pre-release version for phase 1, preset packing list will come with Passport marked as packed status.**
-
 ## Viewing Saved Trips
 
 Choosing the View Saved Trips will show you a list of your created trips.
@@ -47,6 +45,11 @@ Selecting a trip will bring up the corresponding packing list associated with th
 
 <img width="413" height="378" alt="image" src="https://github.com/user-attachments/assets/4b09f077-67e7-4805-a1d6-7e734cf059d4" />
 
-**For Phase 1, only viewing has been implemented. Future versions will allow user to edit and update list item status.**
  
+## Deleting a Saved Trip
+
+Choosing to delete a trip will present you with a list of all the trips you have created. 
+Simply select the trip you want to delete and it will be removed along with it's associated Packing List. 
+
+<img width="397" height="157" alt="image" src="https://github.com/user-attachments/assets/56842754-a563-428f-a890-2dd1655c1151" />
 
