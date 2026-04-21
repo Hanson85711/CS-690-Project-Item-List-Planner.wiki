@@ -99,8 +99,8 @@ Once all the information has been entered, the new item will be added to the lis
 
 Selecting this option will let you delete a selected item off the list. Simply choose your category and item, similar to before and it will be deleted for the respective packing list. 
 
-**Change Quantity of Items Packed: ** This option modifies the amount you've packed for the selected item.
-**Change Total Items Required: ** This option modifies the total you need to pack to mark the status as fully packed.
+**Change Quantity of Items Packed:** This option modifies the amount you've packed for the selected item.
+**Change Total Items Required:** This option modifies the total you need to pack to mark the status as fully packed.
 
 Once an item's quantity packed matches their total items required, it will be automatically set as "Packed". 
 
