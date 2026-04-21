@@ -45,6 +45,49 @@ Selecting a trip will bring up the corresponding packing list associated with th
 
 <img width="413" height="378" alt="image" src="https://github.com/user-attachments/assets/4b09f077-67e7-4805-a1d6-7e734cf059d4" />
 
+## Editing Packing Lists
+Inside each saved trip gives you the ability to edit the attached packing list. 
+You'll be greeted with a menu of options as shown below. 
+
+<img width="490" height="472" alt="image" src="https://github.com/user-attachments/assets/8eac98ed-4374-49ab-b7be-a9f67ea514e3" />
+
+### Marking items as packed
+
+This option allows you to immediately set items as packed. 
+Items that meet the total required amount will be automatically flagged as packed so this amount to pack to the required amount. 
+Please note that selecting a packed item will not make flag it as unpacked. 
+
+Upon selecting this option you'll be asked to choose a category of items. Items are grouped into categories to minimize clutter.
+
+<img width="252" height="143" alt="image" src="https://github.com/user-attachments/assets/3fa1f58f-39d4-4426-a6a1-710ddf7582be" />
+
+From this point onwards, please select the items you want to toggle with the **Space** key and press **Enter** when you're ready
+to finish. 
+
+<img width="456" height="182" alt="image" src="https://github.com/user-attachments/assets/da7bf24b-fbce-4f0e-b7c7-d4eb4cbef0a3" />
+
+You should be able to see the items are now marked as the "Packed" status in the list.
+
+<img width="478" height="453" alt="image" src="https://github.com/user-attachments/assets/d19d66d2-5112-40f3-994c-4d86acf63e2b" />
+
+### Edit Item Quantity
+
+Choosing this allows you to modify each individual item's quantity. Like before, you will select a category. Afterwards you will select which item 
+you want to modify. Once you made your selection, you'll be presented with this screen:
+
+<img width="334" height="164" alt="image" src="https://github.com/user-attachments/assets/28f5e3d0-a75a-4ea5-a906-dfca0438a7fb" />
+
+
+**Change Quantity of Items Packed: ** This option modifies the amount you've packed for the selected item.
+**Change Total Items Required: ** This option modifies the total you need to pack to mark the status as fully packed.
+
+Once an item's quantity packed matches their total items required, it will be automatically set as "Packed". 
+
+Just simply enter the quantity you would like and press enter when you're ready.
+Picture for example.
+
+<img width="457" height="106" alt="image" src="https://github.com/user-attachments/assets/1f0b5b35-5ecf-4344-9fad-ec5b8e4e2545" />
+
  
 ## Deleting a Saved Trip
 
@@ -52,4 +95,5 @@ Choosing to delete a trip will present you with a list of all the trips you have
 Simply select the trip you want to delete and it will be removed along with it's associated Packing List. 
 
 <img width="397" height="157" alt="image" src="https://github.com/user-attachments/assets/56842754-a563-428f-a890-2dd1655c1151" />
+
 
