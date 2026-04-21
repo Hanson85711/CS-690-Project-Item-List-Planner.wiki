@@ -77,6 +77,27 @@ you want to modify. Once you made your selection, you'll be presented with this 
 
 <img width="334" height="164" alt="image" src="https://github.com/user-attachments/assets/28f5e3d0-a75a-4ea5-a906-dfca0438a7fb" />
 
+### Adding a new Item to the list
+
+Selecting this option allows you to create a new item entry to add to your packing list.
+You will be prompted for several pieces of information.
+**Name of the item:** Please enter what the name of the item will be.
+
+<img width="365" height="122" alt="image" src="https://github.com/user-attachments/assets/3c4e8e20-5d6f-4a55-8f74-3293a9102879" />
+
+**Category**: Please select a category for this item to be classified as. 
+
+<img width="332" height="160" alt="image" src="https://github.com/user-attachments/assets/b2bdaa62-def8-4165-b1cf-8bea86dfb1ba" />
+
+**Enter Quantity To Pack**: The total amount of items you require to pack on your trip.
+
+<img width="392" height="156" alt="image" src="https://github.com/user-attachments/assets/ec182e2b-efca-4478-b99d-70ca58ad845f" />
+
+Once all the information has been entered, the new item will be added to the list. 
+
+### Deleting an item
+
+Selecting this option will let you delete a selected item off the list. Simply choose your category and item, similar to before and it will be deleted for the respective packing list. 
 
 **Change Quantity of Items Packed: ** This option modifies the amount you've packed for the selected item.
 **Change Total Items Required: ** This option modifies the total you need to pack to mark the status as fully packed.
