@@ -77,6 +77,17 @@ you want to modify. Once you made your selection, you'll be presented with this 
 
 <img width="334" height="164" alt="image" src="https://github.com/user-attachments/assets/28f5e3d0-a75a-4ea5-a906-dfca0438a7fb" />
 
+**Change Quantity of Items Packed:** This option modifies the amount you've packed for the selected item.
+
+**Change Total Items Required:** This option modifies the total you need to pack to mark the status as fully packed.
+
+Once an item's quantity packed matches their total items required, it will be automatically set as "Packed". 
+
+Just simply enter the quantity you would like and press enter when you're ready.
+Picture for example.
+
+<img width="457" height="106" alt="image" src="https://github.com/user-attachments/assets/1f0b5b35-5ecf-4344-9fad-ec5b8e4e2545" />
+
 ### Adding a new Item to the list
 
 Selecting this option allows you to create a new item entry to add to your packing list.
@@ -98,17 +109,6 @@ Once all the information has been entered, the new item will be added to the lis
 ### Deleting an item
 
 Selecting this option will let you delete a selected item off the list. Simply choose your category and item, similar to before and it will be deleted for the respective packing list. 
-
-**Change Quantity of Items Packed:** This option modifies the amount you've packed for the selected item.
-**Change Total Items Required:** This option modifies the total you need to pack to mark the status as fully packed.
-
-Once an item's quantity packed matches their total items required, it will be automatically set as "Packed". 
-
-Just simply enter the quantity you would like and press enter when you're ready.
-Picture for example.
-
-<img width="457" height="106" alt="image" src="https://github.com/user-attachments/assets/1f0b5b35-5ecf-4344-9fad-ec5b8e4e2545" />
-
  
 ## Deleting a Saved Trip
 
