@@ -1,4 +1,4 @@
-# Version 1.0 Alpha
+# Version 3.0
 
 ## Requirements
 * If running using source files, .NET SDK (recommended) or .NET Runtime 
