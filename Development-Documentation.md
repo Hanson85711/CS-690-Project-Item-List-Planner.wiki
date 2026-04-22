@@ -4,7 +4,7 @@ The Item List Planner is a console-based application built using .NET 10.0 to he
 
 The application allows users to:
 
-* Create and manage trip data and packing lists
+* Create and manage trip data, packing lists, and home inventory. 
 * Add, edit, and remove items
 * Create a tailored shopping list based on missing items from packing list.
 * Persist data through file storage via .txt files. 
