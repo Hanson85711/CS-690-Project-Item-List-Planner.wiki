@@ -41,7 +41,9 @@ dotnet publish -c Release
 ## File Overview
 
 **Menu/UI**
-* ConsoleUI.cs: Handles the console app UI
+* ConsoleUI.cs: Handles the main console UI along with trip creating UI
+* ConsolePackingListUI.cs: Handles console UI functionality for PackingLists
+* ConsoleInventoryListUI.cs: Handles console UI functionality for Inventory
 * Program.cs: Initiates the Console UI app
 
 **Class Data**
@@ -49,7 +51,8 @@ dotnet publish -c Release
 
 **Data Handling**
 * DataManager.cs: Reads Trip File Data and handles saving new incoming trip data. 
-* PackingListManager.cs: Handles reading Packing List data and generating unique file names for new packing list files. 
+* PackingListManager.cs: Handles reading Packing List data and generating unique file names for new packing list files.
+* InventoryManager.cs: Handles file data and manipulation for the Inventory List.  
 
 **Saving to File**
 * FileSaver.cs: Handles parsing and saving the trip and packing list data into a .txt file for system to read later. 
