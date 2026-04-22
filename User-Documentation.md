@@ -109,12 +109,56 @@ Once all the information has been entered, the new item will be added to the lis
 ### Deleting an item
 
 Selecting this option will let you delete a selected item off the list. Simply choose your category and item, similar to before and it will be deleted for the respective packing list. 
- 
+
+## Create a Shopping List
+
+Each Trip's Packing List gives you the option to create a tailored shopping list based on what you're missing.
+For this example we will be using this packing list:
+
+<img width="452" height="505" alt="image" src="https://github.com/user-attachments/assets/2d05d336-b948-4d5c-a0ae-c91b488b8b9b" />
+
+
+We're missing 1x shirt, 1x sunscreen, 1x beach towel and 1x sunglasses. Choosing the Create shopping list will gives us this:
+
+<img width="473" height="272" alt="image" src="https://github.com/user-attachments/assets/66d2e15d-0a76-4a26-9b8c-f55d5e1161de" />
+
+
+However, thats not all. If you have the item entered into the [Inventory System](https://github.com/Hanson85711/CS-690-Project-Item-List-Planner/wiki/User-Documentation/_edit#inventory-system), the system will detect it and notify you accordingly. (Please note that items must match categories in order for the system to detect it.)
+
+Example:
+
+<img width="500" height="270" alt="image" src="https://github.com/user-attachments/assets/ad58e1ec-5343-4f16-ac20-478e7f7e8935" />
+
+
+  
 ## Deleting a Saved Trip
 
 Choosing to delete a trip will present you with a list of all the trips you have created. 
 Simply select the trip you want to delete and it will be removed along with it's associated Packing List. 
 
 <img width="397" height="157" alt="image" src="https://github.com/user-attachments/assets/56842754-a563-428f-a890-2dd1655c1151" />
+
+## Inventory System
+
+Here is where you can keep track of your items at home. By keeping track of the items you have, it lessens the likelihood of
+buying duplicate items. When first entering this option you will be presented with the following menu:
+
+<img width="390" height="232" alt="image" src="https://github.com/user-attachments/assets/040a2a78-86a7-4cb1-aac2-322d6d0d55cb" />
+
+**Add Item**: Adds an item with the entered information to the inventory list, similar to the packing list option above. Successfully adding
+an item will result in the inventory list being updated to look something like this.
+
+<img width="402" height="236" alt="image" src="https://github.com/user-attachments/assets/cc1b33aa-a8b3-4cf1-8bf4-a2a6060f98c7" />
+
+
+**Edit Item Quantity**: Edits the number of items left in stock. Be sure to update this whenever your stock quantity change or even run out for
+better effectiveness! (This will come in handy for the Shopping List Function).
+
+As an example, if you set an item's stock to 0, it will display a red warning reminder.
+
+<img width="410" height="244" alt="image" src="https://github.com/user-attachments/assets/71aea3b8-5c3e-48a7-a648-62da455f6efb" />
+
+**Delete Item**: Deletes the item completely from the inventory list.
+
 
 
