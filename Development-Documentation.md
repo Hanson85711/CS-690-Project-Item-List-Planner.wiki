@@ -23,6 +23,8 @@ The application allows users to:
 
 ## Running and Building
 **Make sure your terminal is in the root project directory (ItemPlanner) before running these.** 
+**Running the application**
+Download the latest release version for your corresponding OS and run the included ItemPlanner file.
 
 **Running the project using source files**
 ```
@@ -33,7 +35,6 @@ dotnet run
 ```
 dotnet publish -c Release
 ```
-
 ## File Overview
 
 **Menu/UI**
